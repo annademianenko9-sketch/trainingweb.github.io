@@ -1,0 +1,185 @@
+<!DOCTYPE html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>More about me</title>
+    <link
+      href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.3/dist/css/bootstrap.min.css"
+      rel="stylesheet"
+    />
+    <script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.8/dist/js/bootstrap.bundle.min.js"></script>
+
+    <style>
+      .another-nav {
+        background-color: rgb(221, 19, 191);
+        color: white;
+      }
+      .another-nav:hover,
+      .another-nav:focus {
+        background-color: rgb(180, 10, 155);
+        color: white;
+        box-shadow: 0 0 15px rgba(221, 19, 191, 0.6);
+      }
+
+      .flip-card {
+        background-color: transparent;
+        width: 100%;
+        height: 400px;
+        perspective: 1000px;
+      }
+
+      .flip-card-inner {
+        position: relative;
+        width: 100%;
+        height: 100%;
+        text-align: center;
+        transition: transform 2s;
+        transform-style: preserve-3d;
+      }
+
+      .flip-card:hover .flip-card-inner {
+        transform: rotateY(180deg);
+      }
+
+      .flip-card-front,
+      .flip-card-back {
+        position: absolute;
+        width: 100%;
+        height: 100%;
+        backface-visibility: hidden;
+        border: 1px solid #ddd;
+        border-radius: 10px;
+        overflow: hidden;
+      }
+
+      .flip-card-front img {
+        width: 100%;
+        height: 100%;
+        object-fit: cover;
+      }
+
+      .flip-card-back {
+        background-color: rgb(221, 19, 191);
+        color: white;
+        transform: rotateY(180deg);
+        display: flex;
+        flex-direction: column;
+        justify-content: center;
+        align-items: center;
+        padding: 1em;
+      }
+
+      .flip-card-back h5 {
+        font-size: 1.5rem;
+        margin-bottom: 10px;
+      }
+
+      .flip-card-back p {
+        font-size: 1rem;
+      }
+    </style>
+    <style>
+      .container {
+        text-align: center;
+      }
+    </style>
+    <style>
+      body {
+        background-color: rgb(254, 222, 251);
+      }
+    </style>
+  </head>
+  <body>
+    <nav class="navbar navbar-expand-lg another-nav navbar-dark">
+      <div class="container">
+        <a class="navbar-brand p-0" href="/">
+          <img src="CC.png" alt="logo" width="45" />
+        </a>
+        <button
+          class="navbar-toggler"
+          type="button"
+          data-bs-toggle="collapse"
+          data-bs-target="#navbarNav"
+          aria-controls="navbarNav"
+          aria-expanded="false"
+          aria-label="Toggle navigation"
+        >
+          <span class="navbar-toggler-icon"></span>
+        </button>
+        <div class="collapse navbar-collapse" id="navbarNav">
+          <ul class="navbar-nav">
+            <li class="nav-item">
+              <a class="nav-link" aria-current="page" href="/">Home</a>
+            </li>
+            <li class="nav-item">
+              <a class="nav-link active" href="places.html">More about me</a>
+            </li>
+          </ul>
+        </div>
+      </div>
+    </nav>
+
+    <div class="container my-5">
+      <div class="row row-cols-1 row-cols-md-2 row-cols-lg-3 g-5">
+        <div class="col">
+          <div class="flip-card">
+            <div class="flip-card-inner">
+              <div class="flip-card-front">
+                <img src="images.png" alt="cat with wine" />
+              </div>
+              <div class="flip-card-back">
+                <h5>Котик и вино 🍷</h5>
+                <p>
+                  Этот кот знает толк в отдыхе и наслаждается каждой минутой.
+                </p>
+              </div>
+            </div>
+          </div>
+        </div>
+
+        <div class="col">
+          <div class="flip-card">
+            <div class="flip-card-inner">
+              <div class="flip-card-front">
+                <img src="images (1).png" alt="another cat" />
+              </div>
+              <div class="flip-card-back">
+                <h5>Кот на чиле 😎</h5>
+                <p>
+                  Когда у тебя всё под контролем и можно просто быть счастливым.
+                </p>
+              </div>
+            </div>
+          </div>
+        </div>
+
+        <div class="col">
+          <div class="flip-card">
+            <div class="flip-card-inner">
+              <div class="flip-card-front">
+                <img src="line3-1-BsH7kPrv.png" alt="funny cat" />
+              </div>
+              <div class="flip-card-back">
+                <img src="qrcode.png" alt="code" width="350" />
+              </div>
+            </div>
+          </div>
+        </div>
+      </div>
+    </div>
+    <div class="container" style="margin: 90px">
+      <h2>ABOUT US</h2>
+      <p>
+        Monobank (укр. монобанк) — український необанк, що обслуговує понад 7
+        млн клієнтів. Посідає № 2 в Google Play та № 2 в App Store серед
+        найпопулярніших фінансових застосунків України. Показник щоденно
+        активних користувачів сягає 1,3 млн. Для роботи використовується
+        банківська ліцензія Універсал Банку, що входить до групи TAC і належить
+        українському бізнесмену Сергію Тігіпку. 2018 року був визнаним найкращим
+        українським FinTech-стартапом за версією PaySpace Magazine Awards і
+        «Необанком року» від FinAwards.
+      </p>
+    </div>
+  </body>
+</html>
